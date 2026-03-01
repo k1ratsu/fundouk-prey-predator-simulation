@@ -1,0 +1,9 @@
+# Java compiled files 
+.class
+
+# Output directories
+bin/
+
+# IDE files
+.vscode/
+
